@@ -1,0 +1,4 @@
+pyspark>=3.5
+pytest>=7.0
+# airflow is a deployment dependency for dags/ only:
+# apache-airflow>=2.8
